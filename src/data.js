@@ -64,7 +64,7 @@ export const THEME = {
 
 export const NAV = [
   ["/", "Home"],
-  ["/restaurant", "Restaurant"],
+  ["/restaurant", "Menu"],
   ["/about", "About"],
   ["/gallery", "Gallery"],
   ["/contact", "Contact"],
